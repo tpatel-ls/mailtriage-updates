@@ -1,0 +1,12 @@
+{
+  "version": "2.0.1",
+  "notes": "Internal build (not code-signed).",
+  "pub_date": "2026-12-02T00:13:22Z",
+  "code_signed": false,
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZjVyUzVmd2FwbVZIQkwzc3lHM3lhNVBIbFBvK0R3eUsrMzhXYzVzMDk3dWpBNVNTQkEwZ0doS2lWYkJodWlNdmhQNk82aXpDK2poNEl4SzA4aEhIRVZmR1hSTm1CcEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcwMzg4CWZpbGU6TFMgTWFpbF8yLjAuMV94NjQtc2V0dXAuZXhlCjduVGhHTGpISHFZb0VMWkc4ZkRpTnlNbEpFTmZXcFdUbWxKUEdpSndvWms2MEoxY3dwb0FvUER4SHl4Wk4zY0pWYWtBVG93TmFGOG40TmJWaVNZL0NBPT0K",
+      "url": "https://github.com/tpatel-ls/mailtriage-updates/releases/download/windows-v2.0.1/LS.Mail_2.0.1_x64-setup.exe"
+    }
+  }
+}
