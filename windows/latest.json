@@ -1,12 +1,12 @@
 {
-  "version": "2.0.5",
+  "version": "2.0.6",
   "notes": "Internal build (not code-signed).",
-  "pub_date": "2026-12-03T12:26:40Z",
+  "pub_date": "2026-12-03T20:24:04Z",
   "code_signed": false,
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZjVyUzVmd2FwbWNXOG9UdkNQeUYzaTJETjQ2NjBLaFFZRC91anB2cGEydjd5eGhpZHpYRE1qVTNiL052NTVGOElFQWhoY1ppZDJQMUU2clpqOVBWbUcyOVM0OXJCRlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAwNzgzCWZpbGU6TFMgTWFpbF8yLjAuNV94NjQtc2V0dXAuZXhlCjRvaUxGY2Y0TXcwaFl6bVl6M3ZPWHJGNmZ4WHpaRXgxekx1WXQ5WWlYb3JRd3RUanUrSnRHZUcrd3A1TXpVU3dlRmxpU3U1YkF0UEhlcXl1OCswZ0FBPT0K",
-      "url": "https://github.com/tpatel-ls/mailtriage-updates/releases/download/windows-v2.0.5/LS.Mail_2.0.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZjVyUzVmd2FwbWZPTEMybzMvb2JaU2JzTkVhaERyUGdUSEtvSXBxYkJHaHNUSjJHamhMM2RZYXJQUUdTdS9wSE9TSy81c2xQdXdGRW1QaHNuS0pBUTV4OThYenJNYmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI5NDI5CWZpbGU6TFMgTWFpbF8yLjAuNl94NjQtc2V0dXAuZXhlCkJLRUVyeTlCb3RjdVo5YXhJTkVLMzdBcWVzeTYxU2k3U1ZMSGhFb3NFWWFMaEh1bG15eEdoUEY3TlR6Y0llcHp5MC9ob0dGUDczcHh3M1UwV2tQMUJBPT0K",
+      "url": "https://github.com/tpatel-ls/mailtriage-updates/releases/download/windows-v2.0.6/LS.Mail_2.0.6_x64-setup.exe"
     }
   }
 }
