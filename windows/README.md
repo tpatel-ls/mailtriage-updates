@@ -3,7 +3,7 @@
 LS Mail for the LS Global Group team, on Windows 10 (version 1809 or later)
 and Windows 11.
 
-**[Download LS Mail 2.0.9 for Windows](https://github.com/tpatel-ls/mailtriage-updates/releases/download/windows-v2.0.9/LS.Mail_2.0.9_x64-setup.exe)**
+**[Download LS Mail 2.0.10 for Windows](https://github.com/tpatel-ls/mailtriage-updates/releases/download/windows-v2.0.10/LS.Mail_2.0.10_x64-setup.exe)**
 
 > **Internal build.** This version isn't signed with a code-signing
 > certificate yet, so Windows warns you before the installer opens. That's
