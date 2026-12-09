@@ -442,5 +442,13 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/tpatel-ls/mailtriage-updates/releases/download/v2.0.16/MailTriage-2.0.16.zip" length="33092406" type="application/octet-stream" sparkle:edSignature="wPirdvePNlTOPl+E7/jmjd9bviPy0Fnxv/8oekSfTPNIbFbFBXKHuei55r1TVbGlrGj7NzhK53fD418Cdjc6Dw==" />
     </item>
+    <item>
+      <title>2.0.17</title>
+      <pubDate>Wed, 09 Dec 2026 03:50:45 +0000</pubDate>
+      <sparkle:version>202612082030</sparkle:version>
+      <sparkle:shortVersionString>2.0.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/tpatel-ls/mailtriage-updates/releases/download/v2.0.17/MailTriage-2.0.17.zip" length="35402643" type="application/octet-stream" sparkle:edSignature="d2w8ys8pIr+Gg3zy7k+/7/z9Qm3F4N8KwjbpaAJAlt6D66WgMRaDYhE0ilYWtGr1sINhjzbSFzY6JYcMnwyFCg==" />
+    </item>
   </channel>
 </rss>
