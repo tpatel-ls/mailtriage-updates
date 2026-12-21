@@ -493,5 +493,14 @@
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure url="https://github.com/tpatel-ls/mailtriage-updates/releases/download/v2.0.22/MailTriage-2.0.22.zip" length="15684781" type="application/octet-stream" sparkle:edSignature="b3ihAEX8L/rPPlpugZlgzmZ8BgD9XllJ29HHNdvHbJBc9RK3A/ko1PQziUab2g0kDqf1ql6iVddQv+9yyNolBg==" />
     </item>
+    <item>
+      <title>2.0.25</title>
+      <pubDate>Mon, 21 Dec 2026 18:10:42 +0000</pubDate>
+      <sparkle:version>202612202323</sparkle:version>
+      <sparkle:shortVersionString>2.0.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/tpatel-ls/mailtriage-updates/releases/download/v2.0.25/MailTriage-2.0.25.zip" length="16345425" type="application/octet-stream" sparkle:edSignature="PP6xNwX5mn6vmyJqbIsMxx8UNI/jHneMTcEr9PHJJPxkQcmXwyi5/wvNDsK9z7zeBbjlk9f2zlLRZz4uTcbYBg==" />
+    </item>
   </channel>
 </rss>
